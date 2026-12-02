@@ -418,6 +418,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:adam-j-graves",
+    "name": "Adam J. Graves",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:adam-leon",
     "name": "Adam Leon",
     "roles": [
@@ -520,6 +529,15 @@
   {
     "id": "person:ademir-kenovi",
     "name": "Ademir Kenović",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:adi-barash",
+    "name": "Adi Barash",
     "roles": [
       "director"
     ],
@@ -1105,6 +1123,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:akira-okazaki",
+    "name": "Akira Okazaki",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:akiva-goldsman",
     "name": "Akiva Goldsman",
     "roles": [
@@ -1226,15 +1253,6 @@
   {
     "id": "person:alain-corneau",
     "name": "Alain Corneau",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:alain-cuniot",
-    "name": "Alain Cuniot",
     "roles": [
       "director"
     ],
@@ -1712,6 +1730,15 @@
   {
     "id": "person:albert-maysles",
     "name": "Albert Maysles",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:albert-mkrtchyan",
+    "name": "Albert Mkrtchyan",
     "roles": [
       "director"
     ],
@@ -2462,6 +2489,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:alex-rademakers",
+    "name": "Alex Rademakers",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:alex-stapleton",
     "name": "Alex Stapleton",
     "roles": [
@@ -2500,6 +2536,15 @@
   {
     "id": "person:alex-zamm",
     "name": "Alex Zamm",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:alexander-boguslavsky",
+    "name": "Alexander Boguslavsky",
     "roles": [
       "director"
     ],
@@ -2843,6 +2888,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:alexia-walther",
+    "name": "Alexia Walther",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:alexij-kharitidi",
     "name": "Alexij Kharitidi",
     "roles": [
@@ -2888,6 +2942,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:alf-brustellin",
+    "name": "Alf Brustellin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:alf-sj-berg",
     "name": "Alf Sjöberg",
     "roles": [
@@ -2901,6 +2964,15 @@
     "name": "Alfie Bass",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:alfonso-balc-zar",
+    "name": "Alfonso Balcázar",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -3159,6 +3231,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ali-shirazi",
+    "name": "Ali Shirazi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ali-soozandeh",
     "name": "Ali Soozandeh",
     "roles": [
@@ -3405,6 +3486,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:alison-nigh-strelich",
+    "name": "Alison Nigh-Strelich",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:alison-snowden",
     "name": "Alison Snowden",
     "roles": [
@@ -3416,6 +3506,15 @@
   {
     "id": "person:alison-thompson",
     "name": "Alison Thompson",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:alissa-knight",
+    "name": "Alissa Knight",
     "roles": [
       "director"
     ],
@@ -3766,8 +3865,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:amber-hollibaugh",
+    "name": "Amber Hollibaugh",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:amedeo-fago",
     "name": "Amedeo Fago",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ameer-fakher-eldin",
+    "name": "Ameer Fakher Eldin",
     "roles": [
       "director"
     ],
@@ -3804,6 +3921,15 @@
   {
     "id": "person:amir-azizi",
     "name": "Amir Azizi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:amir-houshang-moein",
+    "name": "Amir Houshang Moein",
     "roles": [
       "director"
     ],
@@ -3885,15 +4011,6 @@
   {
     "id": "person:amos-kollek",
     "name": "Amos Kollek",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:amram-eli-nowak",
-    "name": "Amram Eli Nowak",
     "roles": [
       "director"
     ],
@@ -4048,6 +4165,15 @@
   {
     "id": "person:ana-mariscal",
     "name": "Ana Mariscal",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ana-rocha-de-sousa",
+    "name": "Ana Rocha de Sousa",
     "roles": [
       "director"
     ],
@@ -4355,6 +4481,15 @@
   {
     "id": "person:andr-hayato-saito",
     "name": "André Hayato Saito",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:andr-hunebelle",
+    "name": "André Hunebelle",
     "roles": [
       "director"
     ],
@@ -4880,6 +5015,7 @@
     "id": "person:andrew-l-stone",
     "name": "Andrew L. Stone",
     "roles": [
+      "director",
       "writer"
     ],
     "imdbId": null,
@@ -4895,8 +5031,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:andrew-mollo",
-    "name": "Andrew Mollo",
+    "id": "person:andrew-munger",
+    "name": "Andrew Munger",
     "roles": [
       "director"
     ],
@@ -5222,6 +5358,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ange-leccia",
+    "name": "Ange Leccia",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:angel-tompkins",
     "name": "Angel Tompkins",
     "roles": [
@@ -5467,6 +5612,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ann-tegnell",
+    "name": "Ann Tegnell",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ann-turkel",
     "name": "Ann Turkel",
     "roles": [
@@ -5478,6 +5632,15 @@
   {
     "id": "person:anna-asp",
     "name": "Anna Asp",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:anna-buriachkova",
+    "name": "Anna Buriachkova",
     "roles": [
       "director"
     ],
@@ -5514,6 +5677,15 @@
   {
     "id": "person:anna-cornudella",
     "name": "Anna Cornudella",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:anna-duell",
+    "name": "Anna Duell",
     "roles": [
       "director"
     ],
@@ -5873,6 +6045,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:anne-sewitsky",
+    "name": "Anne Sewitsky",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:anne-shirley",
     "name": "Anne Shirley",
     "roles": [
@@ -5893,6 +6074,15 @@
   {
     "id": "person:anne-villac-que",
     "name": "Anne Villacèque",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:annekatrin-hendel",
+    "name": "Annekatrin Hendel",
     "roles": [
       "director"
     ],
@@ -5990,6 +6180,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:annie-watson",
+    "name": "Annie Watson",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:anno-saul",
+    "name": "Anno Saul",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:anouk-aim-e",
     "name": "Anouk Aimée",
     "roles": [
@@ -6017,6 +6225,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:anselm-spoerri",
+    "name": "Anselm Spoerri",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:anselma-dell-olio",
     "name": "Anselma dell’Olio",
     "roles": [
@@ -6028,6 +6245,15 @@
   {
     "id": "person:anselmo-duarte",
     "name": "Anselmo Duarte",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ansis-epners",
+    "name": "Ansis Epners",
     "roles": [
       "director"
     ],
@@ -6055,6 +6281,15 @@
   {
     "id": "person:ant-nio-de-macedo",
     "name": "António de Macedo",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ant-nio-pedro-vasconcelos",
+    "name": "António-Pedro Vasconcelos",
     "roles": [
       "director"
     ],
@@ -6310,15 +6545,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:anthony-russo",
-    "name": "Anthony Russo",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:anthony-shaffer",
     "name": "Anthony Shaffer",
     "roles": [
@@ -6473,6 +6699,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:antonello-grimaldi",
+    "name": "Antonello Grimaldi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:antoneta-alamat-kusijanovi",
     "name": "Antoneta Alamat Kusijanović",
     "roles": [
@@ -6583,6 +6818,15 @@
   {
     "id": "person:antonio-eceiza",
     "name": "Antonio Eceiza",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:antonio-la-camera",
+    "name": "Antonio La Camera",
     "roles": [
       "director"
     ],
@@ -6709,6 +6953,15 @@
   {
     "id": "person:arantxa-echevarria",
     "name": "Arantxa Echevarria",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:arash-moayyerian",
+    "name": "Arash Moayyerian",
     "roles": [
       "director"
     ],
@@ -7496,15 +7749,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:ash-brannon",
-    "name": "Ash Brannon",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:ashim-ahluwalia",
     "name": "Ashim Ahluwalia",
     "roles": [
@@ -7904,6 +8148,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:aurelio-ghirardelli",
+    "name": "Aurelio Ghirardelli",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:aurelio-grimaldi",
     "name": "Aurelio Grimaldi",
     "roles": [
@@ -8274,6 +8527,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:baker-karim",
+    "name": "Baker Karim",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:bako-sadykov",
     "name": "Bako Sadykov",
     "roles": [
@@ -8508,6 +8770,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:barbara-sonneborn",
+    "name": "Barbara Sonneborn",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:barbara-stanwyck",
     "name": "Barbara Stanwyck",
     "roles": [
@@ -8720,15 +8991,6 @@
   {
     "id": "person:barry-shear",
     "name": "Barry Shear",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:barry-sonnenfeld",
-    "name": "Barry Sonnenfeld",
     "roles": [
       "director"
     ],
@@ -9075,15 +9337,6 @@
     "name": "Believe",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:belma-ba",
-    "name": "Belma Baş",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -9634,6 +9887,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:bernar-h-bert",
+    "name": "Bernar Hébert",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:bernard-cohn",
     "name": "Bernard Cohn",
     "roles": [
@@ -9674,6 +9936,15 @@
     "name": "Bernard Giraudeau",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:bernard-gorki",
+    "name": "Bernard Gorki",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -10112,6 +10383,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:bestor-cram",
+    "name": "Bestor Cram",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:beth-barnes",
+    "name": "Beth Barnes",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:beth-henley",
     "name": "Beth Henley",
     "roles": [
@@ -10310,15 +10599,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:bibo-bergeron",
-    "name": "Bibo Bergeron",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:bigas-luna",
     "name": "Bigas Luna",
     "roles": [
@@ -10339,6 +10619,15 @@
   {
     "id": "person:bilall-fallah",
     "name": "Bilall Fallah",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:bilge-olga",
+    "name": "Bilge Olgaç",
     "roles": [
       "director"
     ],
@@ -10546,8 +10835,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:bill-pohlad",
+    "name": "Bill Pohlad",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:bill-roberts",
     "name": "Bill Roberts",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:bill-ross",
+    "name": "Bill Ross",
     "roles": [
       "director"
     ],
@@ -10731,6 +11038,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:bjarne-henning-jensen",
+    "name": "Bjarne Henning-Jensen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:blair-brown",
     "name": "Blair Brown",
     "roles": [
@@ -10770,6 +11086,15 @@
   {
     "id": "person:blerta-basholli",
     "name": "Blerta Basholli",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:blerta-zeqiri",
+    "name": "Blerta Zeqiri",
     "roles": [
       "director"
     ],
@@ -10952,19 +11277,9 @@
     "tmdbId": null
   },
   {
-    "id": "person:bob-persichetti",
-    "name": "Bob Persichetti",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:bob-peterson",
     "name": "Bob Peterson",
     "roles": [
-      "director",
       "writer"
     ],
     "imdbId": null,
@@ -11180,6 +11495,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:bori-a-simovi",
+    "name": "Boriša Simović",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:boris-frumin",
     "name": "Boris Frumin",
     "roles": [
@@ -11227,6 +11551,15 @@
   {
     "id": "person:boris-sagal",
     "name": "Boris Sagal",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:borislav-ajtinac",
+    "name": "Borislav Šajtinac",
     "roles": [
       "director"
     ],
@@ -11288,6 +11621,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:boyko-dossev",
+    "name": "Boyko Dossev",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:br-ulio-mantovani",
     "name": "Bráulio Mantovani",
     "roles": [
@@ -11320,6 +11662,15 @@
     "name": "Brad Dourif",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:brad-mirman",
+    "name": "Brad Mirman",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -11476,15 +11827,6 @@
     "name": "Brenda Blethyn",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:brenda-chapman",
-    "name": "Brenda Chapman",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -11702,6 +12044,15 @@
     "name": "Brie Larson",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:brigit-hillenius",
+    "name": "Brigit Hillenius",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -12014,15 +12365,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:bruno-chiche",
-    "name": "Bruno Chiche",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:bruno-collet",
     "name": "Bruno Collet",
     "roles": [
@@ -12052,6 +12394,15 @@
   {
     "id": "person:bruno-efranka",
     "name": "Bruno Šefranka",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:bruno-garza",
+    "name": "Bruno Garza",
     "roles": [
       "director"
     ],
@@ -12476,6 +12827,33 @@
     "tmdbId": null
   },
   {
+    "id": "person:c-e-simon",
+    "name": "C.E. Simon",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:c-j-fiery-obasi",
+    "name": "C.J. 'Fiery' Obasi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:c-lin-peter-netzer",
+    "name": "Călin Peter Netzer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:c-line-carridroit",
     "name": "Céline Carridroit",
     "roles": [
@@ -12542,6 +12920,15 @@
   {
     "id": "person:c-t-lin-mitulescu",
     "name": "Cătălin Mitulescu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:c-u-d-ellia",
+    "name": "Céu D'Ellia",
     "roles": [
       "director"
     ],
@@ -12687,10 +13074,28 @@
     "tmdbId": null
   },
   {
+    "id": "person:camila-toker",
+    "name": "Camila Toker",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:camilla-diana",
     "name": "Camilla Diana",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:camilla-str-m-henriksen",
+    "name": "Camilla Strøm Henriksen",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -12822,6 +13227,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:candice-hill",
+    "name": "Candice Hill",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:candida-brady",
     "name": "Candida Brady",
     "roles": [
@@ -12913,6 +13327,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:carl-bessai",
+    "name": "Carl Bessai",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:carl-deal",
     "name": "Carl Deal",
     "roles": [
@@ -12933,6 +13356,15 @@
   {
     "id": "person:carl-franklin",
     "name": "Carl Franklin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:carl-froelich",
+    "name": "Carl Froelich",
     "roles": [
       "director"
     ],
@@ -13050,6 +13482,15 @@
   {
     "id": "person:carlo-francisco-manatad",
     "name": "Carlo Francisco Manatad",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:carlo-g-bler",
+    "name": "Carlo Gébler",
     "roles": [
       "director"
     ],
@@ -14010,6 +14451,15 @@
   {
     "id": "person:chad-chenouga",
     "name": "Chad Chenouga",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:chad-faust",
+    "name": "Chad Faust",
     "roles": [
       "director"
     ],
@@ -15135,6 +15585,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:chris-cottam",
+    "name": "Chris Cottam",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:chris-difford",
     "name": "Chris Difford",
     "roles": [
@@ -15191,15 +15650,6 @@
   {
     "id": "person:chris-menges",
     "name": "Chris Menges",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:chris-miller",
-    "name": "Chris Miller",
     "roles": [
       "director"
     ],
@@ -15353,15 +15803,6 @@
   {
     "id": "person:christian-carion",
     "name": "Christian Carion",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:christian-dor",
-    "name": "Christian Dor",
     "roles": [
       "director"
     ],
@@ -15845,6 +16286,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:christopher-nunez",
+    "name": "Christopher Nunez",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:christopher-petit",
     "name": "Christopher Petit",
     "roles": [
@@ -15910,6 +16360,15 @@
   {
     "id": "person:chuck-jones",
     "name": "Chuck Jones",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:chuck-russell",
+    "name": "Chuck Russell",
     "roles": [
       "director"
     ],
@@ -16117,6 +16576,15 @@
   {
     "id": "person:cl-udia-varej-o",
     "name": "Cláudia Varejão",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:claire-barnett",
+    "name": "Claire Barnett",
     "roles": [
       "director"
     ],
@@ -16915,6 +17383,7 @@
     "id": "person:colm-bair-ad",
     "name": "Colm Bairéad",
     "roles": [
+      "director",
       "writer"
     ],
     "imdbId": null,
@@ -16975,6 +17444,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:conor-kennedy-burke",
+    "name": "Conor Kennedy-Burke",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:conrad-vernon",
     "name": "Conrad Vernon",
     "roles": [
@@ -17013,6 +17491,15 @@
   {
     "id": "person:constantin-popescu",
     "name": "Constantin Popescu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:constantin-popescu-jr",
+    "name": "Constantin Popescu Jr.",
     "roles": [
       "director"
     ],
@@ -17343,6 +17830,24 @@
   {
     "id": "person:cristina-gallego",
     "name": "Cristina Gallego",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:cristopher-robin-camacho-flores",
+    "name": "Cristopher Robin Camacho Flores",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:crystal-kayiza",
+    "name": "Crystal Kayiza",
     "roles": [
       "director"
     ],
@@ -17732,6 +18237,15 @@
   {
     "id": "person:dami-n-szifron",
     "name": "Damián Szifron",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:damian-harris",
+    "name": "Damian Harris",
     "roles": [
       "director"
     ],
@@ -18220,6 +18734,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:daniel-ojari",
+    "name": "Daniel Ojari",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:daniel-petrie",
     "name": "Daniel Petrie",
     "roles": [
@@ -18492,15 +19015,6 @@
   {
     "id": "person:danielle-lessovitz",
     "name": "Danielle Lessovitz",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:danielle-stolz",
-    "name": "Danielle Stolz",
     "roles": [
       "director"
     ],
@@ -18885,15 +19399,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:david-ayer",
-    "name": "David Ayer",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:david-bairstow",
     "name": "David Bairstow",
     "roles": [
@@ -18941,15 +19446,6 @@
   {
     "id": "person:david-borenstein",
     "name": "David Borenstein",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:david-bowers",
-    "name": "David Bowers",
     "roles": [
       "director"
     ],
@@ -19033,6 +19529,15 @@
   {
     "id": "person:david-cronenberg",
     "name": "David Cronenberg",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:david-cutler-kreutz",
+    "name": "David Cutler-Kreutz",
     "roles": [
       "director"
     ],
@@ -19579,6 +20084,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:david-moreau",
+    "name": "David Moreau",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:david-newman",
     "name": "David Newman",
     "roles": [
@@ -19789,15 +20303,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:david-stoten",
-    "name": "David Stoten",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:david-strathairn",
     "name": "David Strathairn",
     "roles": [
@@ -19837,7 +20342,8 @@
     "id": "person:david-thewlis",
     "name": "David Thewlis",
     "roles": [
-      "cast"
+      "cast",
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -19863,6 +20369,15 @@
   {
     "id": "person:david-verbeek",
     "name": "David Verbeek",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:david-wain",
+    "name": "David Wain",
     "roles": [
       "director"
     ],
@@ -20006,6 +20521,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:dean-alioto",
+    "name": "Dean Alioto",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:dean-deblois",
     "name": "Dean DeBlois",
     "roles": [
@@ -20133,6 +20657,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:debbie-ballin",
+    "name": "Debbie Ballin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:debbie-reynolds",
     "name": "Debbie Reynolds",
     "roles": [
@@ -20144,6 +20677,15 @@
   {
     "id": "person:debbie-tucker-green",
     "name": "debbie tucker green",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:deborah-chow",
+    "name": "Deborah Chow",
     "roles": [
       "director"
     ],
@@ -20307,15 +20849,6 @@
   {
     "id": "person:delbert-mann",
     "name": "Delbert Mann",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:delilah-napier",
-    "name": "Delilah Napier",
     "roles": [
       "director"
     ],
@@ -20795,6 +21328,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:dhwani-shah",
+    "name": "Dhwani Shah",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:di-dang-phan",
     "name": "Di Dang Phan",
     "roles": [
@@ -20898,6 +21440,15 @@
     "name": "Diane Cilento",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:diane-english",
+    "name": "Diane English",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -21534,6 +22085,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:dominic-harari",
+    "name": "Dominic Harari",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:dominic-santana",
+    "name": "Dominic Santana",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:dominic-sessa",
     "name": "Dominic Sessa",
     "roles": [
@@ -21572,6 +22141,15 @@
   {
     "id": "person:dominique-cabrera",
     "name": "Dominique Cabrera",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:dominique-de-rivaz",
+    "name": "Dominique de Rivaz",
     "roles": [
       "director"
     ],
@@ -21673,15 +22251,6 @@
     "name": "Don Cheadle",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:don-hall",
-    "name": "Don Hall",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -22139,6 +22708,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:douglas-buck",
+    "name": "Douglas Buck",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:douglas-day-stewart",
     "name": "Douglas Day Stewart",
     "roles": [
@@ -22229,6 +22807,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:drahoslav-holub",
+    "name": "Drahoslav Holub",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:drake-doremus",
     "name": "Drake Doremus",
     "roles": [
@@ -22276,6 +22863,15 @@
   {
     "id": "person:dror-moreh",
     "name": "Dror Moreh",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:du-an-han-k",
+    "name": "Dušan Hanák",
     "roles": [
       "director"
     ],
@@ -22439,6 +23035,15 @@
   {
     "id": "person:dustin-yellin",
     "name": "Dustin Yellin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:dusty-nelson",
+    "name": "Dusty Nelson",
     "roles": [
       "director"
     ],
@@ -22693,8 +23298,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:edgar-barens",
-    "name": "Edgar Barens",
+    "id": "person:edgar-adri-n",
+    "name": "Edgar Adrián",
     "roles": [
       "director"
     ],
@@ -22702,8 +23307,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:edgar-bartenev",
-    "name": "Edgar Bartenev",
+    "id": "person:edgar-barens",
+    "name": "Edgar Barens",
     "roles": [
       "director"
     ],
@@ -22930,6 +23535,15 @@
   {
     "id": "person:edouard-niermans",
     "name": "Edouard Niermans",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:eduard-pentslin",
+    "name": "Eduard Pentslin",
     "roles": [
       "director"
     ],
@@ -23363,6 +23977,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:eileen-hofer",
+    "name": "Eileen Hofer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:eileen-tracey",
+    "name": "Eileen Tracey",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:eitan-green",
     "name": "Eitan Green",
     "roles": [
@@ -23549,6 +24181,15 @@
     "name": "Eleanor Perry",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:eleanor-yule",
+    "name": "Eleanor Yule",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -23744,6 +24385,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:elisabeth-aubert",
+    "name": "Elisabeth Aubert",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:elisabeth-bergner",
     "name": "Elisabeth Bergner",
     "roles": [
@@ -23856,15 +24506,6 @@
     "name": "Elizabeth McGovern",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:elizabeth-montagu",
-    "name": "Elizabeth Montagu",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -24098,6 +24739,15 @@
   {
     "id": "person:ely-dagher",
     "name": "Ely Dagher",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:elysa-wendi",
+    "name": "Elysa Wendi",
     "roles": [
       "director"
     ],
@@ -24821,6 +25471,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:erez-tadmor",
+    "name": "Erez Tadmor",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:eric-ambler",
     "name": "Eric Ambler",
     "roles": [
@@ -24843,6 +25502,15 @@
     "name": "Eric Bergren",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:eric-brown",
+    "name": "Eric Brown",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -25429,6 +26097,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:esteban-larra-n",
+    "name": "Esteban Larraín",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:estelle-hemsley",
     "name": "Estelle Hemsley",
     "roles": [
@@ -25666,6 +26343,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:eugeniusz-cekalski",
+    "name": "Eugeniusz Cekalski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:eun-young-han",
     "name": "Eun-young Han",
     "roles": [
@@ -25851,6 +26537,15 @@
   {
     "id": "person:everardo-gout",
     "name": "Everardo Gout",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:everett-chambers",
+    "name": "Everett Chambers",
     "roles": [
       "director"
     ],
@@ -26318,6 +27013,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:fardin-ansari",
+    "name": "Fardin Ansari",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:farid-bentoumi",
     "name": "Farid Bentoumi",
     "roles": [
@@ -26400,6 +27104,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:fatih-k-z-lg-k",
+    "name": "Fatih Kızılgök",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:fatou-ciss",
     "name": "Fatou Cissé",
     "roles": [
@@ -26440,6 +27153,15 @@
     "name": "Faye Dunaway",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:faye-gilbert",
+    "name": "Faye Gilbert",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -26582,6 +27304,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:felix-tissi",
+    "name": "Felix Tissi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:felix-van-groeningen",
     "name": "Felix van Groeningen",
     "roles": [
@@ -26684,6 +27415,15 @@
   {
     "id": "person:ferenc-kardos",
     "name": "Ferenc Kardos",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ferenc-r-fusz",
+    "name": "Ferenc Rófusz",
     "roles": [
       "director"
     ],
@@ -26935,6 +27675,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:fero-feni",
+    "name": "Fero Fenič",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ferzan-ozpetek",
     "name": "Ferzan Ozpetek",
     "roles": [
@@ -26946,6 +27695,15 @@
   {
     "id": "person:ferzan-zpetek",
     "name": "Ferzan Özpetek",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:fhiona-louise",
+    "name": "Fhiona-Louise",
     "roles": [
       "director"
     ],
@@ -26973,6 +27731,15 @@
   {
     "id": "person:filip-bajon",
     "name": "Filip Bajon",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:filip-remunda",
+    "name": "Filip Remunda",
     "roles": [
       "director"
     ],
@@ -27323,6 +28090,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:ford-beebe",
+    "name": "Ford Beebe",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ford-beebe-jr",
+    "name": "Ford Beebe Jr.",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:forest-whitaker",
     "name": "Forest Whitaker",
     "roles": [
@@ -27388,6 +28173,15 @@
   {
     "id": "person:fr-d-ric-rossif",
     "name": "Frédéric Rossif",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:fr-d-ric-roullier-gall",
+    "name": "Frédéric Roullier-Gall",
     "roles": [
       "director"
     ],
@@ -28073,10 +28867,28 @@
     "tmdbId": null
   },
   {
+    "id": "person:franco-maresco",
+    "name": "Franco Maresco",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:franco-nero",
     "name": "Franco Nero",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:franco-piavoli",
+    "name": "Franco Piavoli",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -28137,6 +28949,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:frank-beyer",
+    "name": "Frank Beyer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:frank-borzage",
     "name": "Frank Borzage",
     "roles": [
@@ -28183,15 +29004,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:frank-coraci",
-    "name": "Frank Coraci",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:frank-cottrell-boyce",
     "name": "Frank Cottrell-Boyce",
     "roles": [
@@ -28205,7 +29017,6 @@
     "name": "Frank Darabont",
     "roles": [
       "cast",
-      "director",
       "writer"
     ],
     "imdbId": null,
@@ -28502,6 +29313,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:franka-potente",
+    "name": "Franka Potente",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:franklin-j-schaffner",
     "name": "Franklin J. Schaffner",
     "roles": [
@@ -28576,6 +29396,15 @@
   {
     "id": "person:franz-schnyder",
     "name": "Franz Schnyder",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:franz-winzentsen",
+    "name": "Franz Winzentsen",
     "roles": [
       "director"
     ],
@@ -28918,6 +29747,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:fu-chaowu",
+    "name": "Fu Chaowu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:fulvio-risuleo",
     "name": "Fulvio Risuleo",
     "roles": [
@@ -28929,6 +29767,15 @@
   {
     "id": "person:fumiki-watanabe",
     "name": "Fumiki Watanabe",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:fyodor-bondarchuk",
+    "name": "Fyodor Bondarchuk",
     "roles": [
       "director"
     ],
@@ -29144,15 +29991,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:g-rard-vergez",
-    "name": "Gérard Vergez",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:g-rard-vienne",
     "name": "Gérard Vienne",
     "roles": [
@@ -29182,6 +30020,15 @@
   {
     "id": "person:g-w-pabst",
     "name": "G. W. Pabst",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:g-za-berem-nyi",
+    "name": "Géza Bereményi",
     "roles": [
       "director"
     ],
@@ -29561,15 +30408,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:garth-davis",
-    "name": "Garth Davis",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:garth-jennings",
     "name": "Garth Jennings",
     "roles": [
@@ -29635,15 +30473,6 @@
   {
     "id": "person:gary-fleder",
     "name": "Gary Fleder",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:gary-goldman",
-    "name": "Gary Goldman",
     "roles": [
       "director"
     ],
@@ -29774,6 +30603,15 @@
   {
     "id": "person:gaspar-no",
     "name": "Gaspar Noé",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:gast-n-duprat",
+    "name": "Gastón Duprat",
     "roles": [
       "director"
     ],
@@ -30891,8 +31729,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:geralyn-pezanoski",
+    "name": "Geralyn Pezanoski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:gerard-bryant",
     "name": "Gerard Bryant",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:gerard-holdsworth",
+    "name": "Gerard Holdsworth",
     "roles": [
       "director"
     ],
@@ -31017,6 +31873,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:giacomo-cimini",
+    "name": "Giacomo Cimini",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:giacomo-covi",
     "name": "Giacomo Covi",
     "roles": [
@@ -31116,6 +31981,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:gianfranco-pannone",
+    "name": "Gianfranco Pannone",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:gianfranco-rosi",
     "name": "Gianfranco Rosi",
     "roles": [
@@ -31175,15 +32049,6 @@
     "name": "Gig Young",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:gil-kenan",
-    "name": "Gil Kenan",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -31297,6 +32162,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:gilles-jobin",
+    "name": "Gilles Jobin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:gilles-lellouche",
     "name": "Gilles Lellouche",
     "roles": [
@@ -31378,10 +32252,28 @@
     "tmdbId": null
   },
   {
+    "id": "person:ginevra-elkann",
+    "name": "Ginevra Elkann",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ginger-rogers",
     "name": "Ginger Rogers",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:gini-reticker",
+    "name": "Gini Reticker",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -31434,6 +32326,15 @@
   {
     "id": "person:giorgio-treves",
     "name": "Giorgio Treves",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:giorgos-efthimiou",
+    "name": "Giorgos Efthimiou",
     "roles": [
       "director"
     ],
@@ -31983,15 +32884,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:goro-miyazaki",
-    "name": "Goro Miyazaki",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:goston-koll-nyi",
     "name": "Ágoston Kollányi",
     "roles": [
@@ -32327,6 +33219,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:gregory-king",
+    "name": "Gregory King",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:gregory-la-cava",
     "name": "Gregory La Cava",
     "roles": [
@@ -32648,6 +33549,7 @@
     "id": "person:guillermo-arriaga",
     "name": "Guillermo Arriaga",
     "roles": [
+      "director",
       "writer"
     ],
     "imdbId": null,
@@ -32702,6 +33604,15 @@
   {
     "id": "person:guillermo-rocamora",
     "name": "Guillermo Rocamora",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:guionne-leroy",
+    "name": "Guionne Leroy",
     "roles": [
       "director"
     ],
@@ -32810,6 +33721,15 @@
   {
     "id": "person:gust-van-den-berghe",
     "name": "Gust Van Den Berghe",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:gustaf-molander",
+    "name": "Gustaf Molander",
     "roles": [
       "director"
     ],
@@ -32965,6 +33885,15 @@
   {
     "id": "person:guy-l-cot",
     "name": "Guy L. Coté",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:guy-larsen",
+    "name": "Guy Larsen",
     "roles": [
       "director"
     ],
@@ -33542,6 +34471,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:halina-reijn",
+    "name": "Halina Reijn",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:hall-bartlett",
     "name": "Hall Bartlett",
     "roles": [
@@ -33736,6 +34674,15 @@
     "name": "Hanns Kräly",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:hans-alfredson",
+    "name": "Hans Alfredson",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -34741,15 +35688,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:henri-fabiani",
-    "name": "Henri Fabiani",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:henri-fescourt",
     "name": "Henri Fescourt",
     "roles": [
@@ -35065,6 +36003,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:herbert-achternbusch",
+    "name": "Herbert Achternbusch",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:herbert-biberman",
     "name": "Herbert Biberman",
     "roles": [
@@ -35294,6 +36241,15 @@
     "name": "Hermione Gingold",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:hern-n-bel-n",
+    "name": "Hernán Belón",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -36166,6 +37122,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:hugo-fregonese",
+    "name": "Hugo Fregonese",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:hugo-niebeling",
     "name": "Hugo Niebeling",
     "roles": [
@@ -36301,6 +37266,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:hyun-joo-kim",
+    "name": "Hyun-Joo Kim",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:i-a-l-diamond",
     "name": "I. A. L. Diamond",
     "roles": [
@@ -36314,6 +37288,15 @@
     "name": "I Believe In You",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:i-lker-atak",
+    "name": "İlker Çatak",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -36518,6 +37501,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ida-hansen-eld-en",
+    "name": "Ida Hansen Eldøen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ida-kami-ska",
     "name": "Ida Kamińska",
     "roles": [
@@ -36590,6 +37582,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:igor-maslennikov",
+    "name": "Igor Maslennikov",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:igor-minayev",
     "name": "Igor Minayev",
     "roles": [
@@ -36610,6 +37611,15 @@
   {
     "id": "person:igor-talankin",
     "name": "Igor Talankin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ihor-minayev",
+    "name": "Ihor Minayev",
     "roles": [
       "director"
     ],
@@ -36716,6 +37726,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ime-imatovi",
+    "name": "Šime Šimatović",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:imelda-staunton",
     "name": "Imelda Staunton",
     "roles": [
@@ -36727,6 +37746,15 @@
   {
     "id": "person:immy-humes",
     "name": "Immy Humes",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:imre-feh-r",
+    "name": "Imre Fehér",
     "roles": [
       "director"
     ],
@@ -37637,6 +38665,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ivan-passer",
+    "name": "Ivan Passer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ivan-popov",
     "name": "Ivan Popov",
     "roles": [
@@ -37648,15 +38685,6 @@
   {
     "id": "person:ivan-pyryev",
     "name": "Ivan Pyryev",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:ivan-reitman",
-    "name": "Ivan Reitman",
     "roles": [
       "director"
     ],
@@ -37755,7 +38783,7 @@
   },
   {
     "id": "person:j-c-chandor",
-    "name": "J.C. Chandor",
+    "name": "J. C. Chandor",
     "roles": [
       "director",
       "writer"
@@ -38009,6 +39037,15 @@
   {
     "id": "person:j-rgen-roos",
     "name": "Jørgen Roos",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:j-rn-donner",
+    "name": "Jörn Donner",
     "roles": [
       "director"
     ],
@@ -38478,6 +39515,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jackson-hendee",
+    "name": "Jackson Hendee",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jaclyn-jose",
     "name": "Jaclyn Jose",
     "roles": [
@@ -38525,15 +39571,6 @@
   {
     "id": "person:jacob-tschernia",
     "name": "Jacob Tschernia",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:jacobo-calder-n",
-    "name": "Jacobo Calderón",
     "roles": [
       "director"
     ],
@@ -38668,6 +39705,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jacques-bral",
+    "name": "Jacques Bral",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jacques-brel",
     "name": "Jacques Brel",
     "roles": [
@@ -38679,6 +39725,15 @@
   {
     "id": "person:jacques-cardon",
     "name": "Jacques Cardon",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jacques-cluzaud",
+    "name": "Jacques Cluzaud",
     "roles": [
       "director"
     ],
@@ -38824,7 +39879,8 @@
     "id": "person:jacques-perrin",
     "name": "Jacques Perrin",
     "roles": [
-      "cast"
+      "cast",
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -38934,6 +39990,15 @@
     "name": "Jadwiga Jankowska-Cieślak",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jafar-najafi",
+    "name": "Jafar Najafi",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -39497,6 +40562,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:james-lee",
+    "name": "James Lee",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:james-longley",
     "name": "James Longley",
     "roles": [
@@ -39543,15 +40617,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:james-moll",
-    "name": "James Moll",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:james-neilson",
     "name": "James Neilson",
     "roles": [
@@ -39572,6 +40637,15 @@
   {
     "id": "person:james-parrott",
     "name": "James Parrott",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:james-pilkington",
+    "name": "James Pilkington",
     "roles": [
       "director"
     ],
@@ -40502,6 +41576,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jaume-balaguer",
+    "name": "Jaume Balagueró",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:javier-aguirre",
     "name": "Javier Aguirre",
     "roles": [
@@ -40863,6 +41946,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jean-claude-van-damme",
+    "name": "Jean-Claude Van Damme",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jean-cocteau",
     "name": "Jean Cocteau",
     "roles": [
@@ -41160,15 +42252,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:jean-louis-bertuccelli",
-    "name": "Jean-Louis Bertuccelli",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:jean-louis-bertucelli",
     "name": "Jean-Louis Bertucelli",
     "roles": [
@@ -41349,15 +42432,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:jean-mihail",
-    "name": "Jean Mihail",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:jean-mitry",
     "name": "Jean Mitry",
     "roles": [
@@ -41453,15 +42527,6 @@
     "name": "Jean-Paul Sartre",
     "roles": [
       "writer"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:jean-paul-t-r-k",
-    "name": "Jean-Paul Török",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -42237,6 +43302,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jennifer-kent",
+    "name": "Jennifer Kent",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jennifer-lawrence",
     "name": "Jennifer Lawrence",
     "roles": [
@@ -42300,8 +43374,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:jennifer-yuh-nelson",
-    "name": "Jennifer Yuh Nelson",
+    "id": "person:jennifer-zheng",
+    "name": "Jennifer Zheng",
     "roles": [
       "director"
     ],
@@ -42625,8 +43699,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:jerry-zaks",
-    "name": "Jerry Zaks",
+    "id": "person:jerry-thorpe",
+    "name": "Jerry Thorpe",
     "roles": [
       "director"
     ],
@@ -42634,8 +43708,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:jerry-zucker",
-    "name": "Jerry Zucker",
+    "id": "person:jerry-zaks",
+    "name": "Jerry Zaks",
     "roles": [
       "director"
     ],
@@ -42953,6 +44027,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jh-beetge",
+    "name": "JH Beetge",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jhonny-hendrix-hinestroza",
     "name": "Jhonny Hendrix Hinestroza",
     "roles": [
@@ -43118,6 +44201,15 @@
   {
     "id": "person:jim-cummings",
     "name": "Jim Cummings",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jim-handley",
+    "name": "Jim Handley",
     "roles": [
       "director"
     ],
@@ -44049,15 +45141,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:joe-russo",
-    "name": "Joe Russo",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:joe-talbot",
     "name": "Joe Talbot",
     "roles": [
@@ -44134,15 +45217,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:joel-crawford",
-    "name": "Joel Crawford",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:joel-edgerton",
     "name": "Joel Edgerton",
     "roles": [
@@ -44163,6 +45237,15 @@
   {
     "id": "person:joel-hopkins",
     "name": "Joel Hopkins",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:joel-junior",
+    "name": "Joel Junior",
     "roles": [
       "director"
     ],
@@ -44307,6 +45390,15 @@
   {
     "id": "person:john-abraham",
     "name": "John Abraham",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:john-adams",
+    "name": "John Adams",
     "roles": [
       "director"
     ],
@@ -45229,15 +46321,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:john-mctiernan",
-    "name": "John McTiernan",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:john-meehan",
     "name": "John Meehan",
     "roles": [
@@ -45376,6 +46459,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:john-phillips",
+    "name": "John Phillips",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:john-polson",
     "name": "John Polson",
     "roles": [
@@ -45497,6 +46589,15 @@
   {
     "id": "person:john-schlesinger",
     "name": "John Schlesinger",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:john-shank",
+    "name": "John Shank",
     "roles": [
       "director"
     ],
@@ -45840,6 +46941,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jon-minnis",
+    "name": "Jon Minnis",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jon-n-bloom",
     "name": "Jon N. Bloom",
     "roles": [
@@ -45930,8 +47040,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:jonas-grim-s",
+    "name": "Jonas Grimås",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jonas-grimas",
     "name": "Jonas Grimas",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jonas-odell",
+    "name": "Jonas Odell",
     "roles": [
       "director"
     ],
@@ -45966,8 +47094,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:jonathan-darby",
-    "name": "Jonathan Darby",
+    "id": "person:jonathan-cordish",
+    "name": "Jonathan Cordish",
     "roles": [
       "director"
     ],
@@ -45975,8 +47103,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:jonathan-dayton",
-    "name": "Jonathan Dayton",
+    "id": "person:jonathan-darby",
+    "name": "Jonathan Darby",
     "roles": [
       "director"
     ],
@@ -46085,15 +47213,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:jonathan-lynn",
-    "name": "Jonathan Lynn",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:jonathan-millet",
     "name": "Jonathan Millet",
     "roles": [
@@ -46148,6 +47267,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jonathan-stack",
+    "name": "Jonathan Stack",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:jonathan-tammuz",
     "name": "Jonathan Tammuz",
     "roles": [
@@ -46170,6 +47298,15 @@
     "name": "Jonathan Winters",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jonnie-turpie",
+    "name": "Jonnie Turpie",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -46691,6 +47828,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:joseph-e-merideth",
+    "name": "Joseph E. Merideth",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:joseph-fiennes",
     "name": "Joseph Fiennes",
     "roles": [
@@ -46884,6 +48030,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:josh-banks",
+    "name": "Josh Banks",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:josh-brolin",
     "name": "Josh Brolin",
     "roles": [
@@ -46896,7 +48051,6 @@
     "id": "person:josh-cooley",
     "name": "Josh Cooley",
     "roles": [
-      "director",
       "writer"
     ],
     "imdbId": null,
@@ -47056,6 +48210,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:jovan-eri",
+    "name": "Jovan Đerić",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:jow-zhi-wei",
+    "name": "Jow Zhi Wei",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:joyce-borenstein",
     "name": "Joyce Borenstein",
     "roles": [
@@ -47164,6 +48336,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:juan-hein",
+    "name": "Juan Hein",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:juan-j-campanella",
     "name": "Juan J. Campanella",
     "roles": [
@@ -47173,8 +48354,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:juan-logar-jr",
-    "name": "Juan Logar Jr.",
+    "id": "person:juan-pablo-rebella",
+    "name": "Juan Pablo Rebella",
     "roles": [
       "director"
     ],
@@ -47182,8 +48363,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:juan-pablo-rebella",
-    "name": "Juan Pablo Rebella",
+    "id": "person:juan-pablo-richter",
+    "name": "Juan Pablo Richter",
     "roles": [
       "director"
     ],
@@ -48065,6 +49246,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:jung-sung-il",
+    "name": "Jung Sung-il",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:juno-mak",
     "name": "Juno Mak",
     "roles": [
@@ -48345,6 +49535,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:k-naan",
+    "name": "K'naan",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:k-nakahira",
     "name": "Kō Nakahira",
     "roles": [
@@ -48383,6 +49582,15 @@
   {
     "id": "person:k-zabur-yoshimura",
     "name": "Kōzaburō Yoshimura",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:kacey-fifield",
+    "name": "Kacey Fifield",
     "roles": [
       "director"
     ],
@@ -48491,6 +49699,15 @@
   {
     "id": "person:kamla-abu-zikri",
     "name": "Kamla Abu Zikri",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:kamran-ghadakchian",
+    "name": "Kamran Ghadakchian",
     "roles": [
       "director"
     ],
@@ -48759,8 +49976,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:karin-junger",
+    "name": "Karin Junger",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:karin-westerlund",
     "name": "Karin Westerlund",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:karine-b-langer",
+    "name": "Karine Bélanger",
     "roles": [
       "director"
     ],
@@ -48788,6 +50023,15 @@
   {
     "id": "person:karl-hess",
     "name": "Karl Hess",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:karl-lemieux",
+    "name": "Karl Lemieux",
     "roles": [
       "director"
     ],
@@ -49113,6 +50357,15 @@
   {
     "id": "person:katja-benrath",
     "name": "Katja Benrath",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:katja-esson",
+    "name": "Katja Esson",
     "roles": [
       "director"
     ],
@@ -49535,6 +50788,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ken-lidster",
+    "name": "Ken Lidster",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ken-loach",
     "name": "Ken Loach",
     "roles": [
@@ -49756,6 +51018,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:kevin-harris",
+    "name": "Kevin Harris",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:kevin-hooks",
     "name": "Kevin Hooks",
     "roles": [
@@ -49803,15 +51074,6 @@
   {
     "id": "person:kevin-phillips",
     "name": "Kevin Phillips",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:kevin-reynolds",
-    "name": "Kevin Reynolds",
     "roles": [
       "director"
     ],
@@ -50180,8 +51442,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:kimberly-peirce",
-    "name": "Kimberly Peirce",
+    "id": "person:kimberlee-acquaro",
+    "name": "Kimberlee Acquaro",
     "roles": [
       "director"
     ],
@@ -50288,19 +51550,19 @@
     "tmdbId": null
   },
   {
-    "id": "person:kirk-demicco",
-    "name": "Kirk DeMicco",
+    "id": "person:kirk-douglas",
+    "name": "Kirk Douglas",
     "roles": [
-      "director"
+      "cast"
     ],
     "imdbId": null,
     "tmdbId": null
   },
   {
-    "id": "person:kirk-douglas",
-    "name": "Kirk Douglas",
+    "id": "person:kirk-hendry",
+    "name": "Kirk Hendry",
     "roles": [
-      "cast"
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -50445,6 +51707,15 @@
   {
     "id": "person:kjell-grede",
     "name": "Kjell Grede",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:klaus-h-r",
+    "name": "Klaus Härö",
     "roles": [
       "director"
     ],
@@ -50660,6 +51931,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:kosta-raki-evi",
+    "name": "Kosta Rakićević",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:kosta-risti",
     "name": "Kosta Ristić",
     "roles": [
@@ -50680,6 +51960,15 @@
   {
     "id": "person:kostis-charamountanis",
     "name": "Kostis Charamountanis",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:kourosh-ahari",
+    "name": "Kourosh Ahari",
     "roles": [
       "director"
     ],
@@ -50997,15 +52286,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:kyla-romero",
-    "name": "Kyla Romero",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:kyle-henry",
     "name": "Kyle Henry",
     "roles": [
@@ -51062,6 +52342,15 @@
   {
     "id": "person:l-gorokhov",
     "name": "L. Gorokhov",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:l-ho-ng",
+    "name": "Lê Hoàng",
     "roles": [
       "director"
     ],
@@ -51150,6 +52439,33 @@
     "tmdbId": null
   },
   {
+    "id": "person:l-szl-kalm-r",
+    "name": "László Kalmár",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:l-szl-kardos",
+    "name": "László Kardos",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:l-szl-lugossy",
+    "name": "László Lugossy",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:l-szl-nemes",
     "name": "László Nemes",
     "roles": [
@@ -51170,6 +52486,15 @@
   {
     "id": "person:l-szl-szab",
     "name": "László Szabó",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:l-tfi-akad",
+    "name": "Lütfi Akad",
     "roles": [
       "director"
     ],
@@ -51402,15 +52727,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:lana-wachowski",
-    "name": "Lana Wachowski",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:lance-hammer",
     "name": "Lance Hammer",
     "roles": [
@@ -51468,6 +52784,15 @@
   {
     "id": "person:larry-hankin",
     "name": "Larry Hankin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:larry-kent",
+    "name": "Larry Kent",
     "roles": [
       "director"
     ],
@@ -51732,6 +53057,15 @@
     "name": "Laura San Giacomo",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:laura-waddington",
+    "name": "Laura Waddington",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -52135,6 +53469,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:lawrence-fajardo",
+    "name": "Lawrence Fajardo",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:lawrence-g-paull",
     "name": "Lawrence G. Paull",
     "roles": [
@@ -52494,6 +53837,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:lee-wai-shing",
+    "name": "Lee Wai Shing",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:lee-won-tae",
     "name": "Lee Won-tae",
     "roles": [
@@ -52593,6 +53945,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:lene-gr-nlykke",
+    "name": "Lene Grønlykke",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:lenny-abrahamson",
     "name": "Lenny Abrahamson",
     "roles": [
@@ -52622,6 +53983,15 @@
   {
     "id": "person:leo-berkeley",
     "name": "Leo Berkeley",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:leo-c-popkin",
+    "name": "Leo C. Popkin",
     "roles": [
       "director"
     ],
@@ -52876,6 +54246,15 @@
   {
     "id": "person:leonid-varlamov",
     "name": "Leonid Varlamov",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:leontine-sagan",
+    "name": "Leontine Sagan",
     "roles": [
       "director"
     ],
@@ -53305,6 +54684,7 @@
     "id": "person:lex-de-la-iglesia",
     "name": "Álex de la Iglesia",
     "roles": [
+      "director",
       "writer"
     ],
     "imdbId": null,
@@ -53402,7 +54782,7 @@
   },
   {
     "id": "person:liane-cho-han",
-    "name": "Liane-cho Han",
+    "name": "Liane-Cho Han",
     "roles": [
       "director"
     ],
@@ -53441,6 +54821,15 @@
     "name": "Liao Fan",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:liberto-rabal",
+    "name": "Liberto Rabal",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -53601,6 +54990,15 @@
   {
     "id": "person:lilly-wachowski",
     "name": "Lilly Wachowski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:lilo-vilaplana",
+    "name": "Lilo Vilaplana",
     "roles": [
       "director"
     ],
@@ -54090,6 +55488,24 @@
   {
     "id": "person:lluis-racionero-grau",
     "name": "Lluis Racionero Grau",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:lm-formentin",
+    "name": "LM Formentin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:lo-c-espuche",
+    "name": "Loïc Espuche",
     "roles": [
       "director"
     ],
@@ -54666,15 +56082,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:loveleen-tandan",
-    "name": "Loveleen Tandan",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:lowell-ganz",
     "name": "Lowell Ganz",
     "roles": [
@@ -55091,6 +56498,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:lucio-pellegrini",
+    "name": "Lucio Pellegrini",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:lucky-kuswandi",
     "name": "Lucky Kuswandi",
     "roles": [
@@ -55122,6 +56538,15 @@
     "name": "Lucy Alibar",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:lucy-hammond",
+    "name": "Lucy Hammond",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -55238,7 +56663,8 @@
     "id": "person:luigi-lo-cascio",
     "name": "Luigi Lo Cascio",
     "roles": [
-      "cast"
+      "cast",
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -55362,19 +56788,19 @@
     "tmdbId": null
   },
   {
-    "id": "person:luise-rainer",
-    "name": "Luise Rainer",
+    "id": "person:luis-spota",
+    "name": "Luis Spota",
     "roles": [
-      "cast"
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
   },
   {
-    "id": "person:luiz-carlos-saldanha",
-    "name": "Luiz Carlos Saldanha",
+    "id": "person:luise-rainer",
+    "name": "Luise Rainer",
     "roles": [
-      "director"
+      "cast"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -55479,6 +56905,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:lydia-cornett",
+    "name": "Lydia Cornett",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:lyle-r-wheeler",
     "name": "Lyle R. Wheeler",
     "roles": [
@@ -55544,6 +56979,15 @@
   {
     "id": "person:lynn-shelton",
     "name": "Lynn Shelton",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:lynn-smith",
+    "name": "Lynn Smith",
     "roles": [
       "director"
     ],
@@ -55625,6 +57069,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:m-ris-maskal-ns",
+    "name": "Māris Maskalāns",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:m-rk-beleznai",
     "name": "Márk Beleznai",
     "roles": [
@@ -55661,6 +57114,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:ma-duo",
+    "name": "Ma Duo",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ma-gorzata-szumowska",
+    "name": "Małgorzata Szumowska",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ma-lys-vallade",
     "name": "Maïlys Vallade",
     "roles": [
@@ -55681,6 +57152,15 @@
   {
     "id": "person:ma-wenn",
     "name": "Maïwenn",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:maarit-lalli",
+    "name": "Maarit Lalli",
     "roles": [
       "director"
     ],
@@ -55781,6 +57261,15 @@
   {
     "id": "person:mads-br-gger",
     "name": "Mads Brügger",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mads-matthiesen",
+    "name": "Mads Matthiesen",
     "roles": [
       "director"
     ],
@@ -56009,6 +57498,15 @@
   {
     "id": "person:maksym-nakonechnyi",
     "name": "Maksym Nakonechnyi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:malachi-gerard",
+    "name": "Malachi Gerard",
     "roles": [
       "director"
     ],
@@ -56475,6 +57973,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:mar-a-novaro",
+    "name": "María Novaro",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mar-a-silvia-esteve",
+    "name": "María Silvia Esteve",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:marc-all-gret",
     "name": "Marc Allégret",
     "roles": [
@@ -56539,8 +58055,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:marc-james-roels",
-    "name": "Marc James Roels",
+    "id": "person:marc-hurtado",
+    "name": "Marc Hurtado",
     "roles": [
       "director"
     ],
@@ -56633,15 +58149,6 @@
   {
     "id": "person:marcel-carn",
     "name": "Marcel Carné",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:marcel-carri-re",
-    "name": "Marcel Carrière",
     "roles": [
       "director"
     ],
@@ -57207,6 +58714,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:marghanita-laski",
+    "name": "Marghanita Laski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:margherita-mazzucco",
     "name": "Margherita Mazzucco",
     "roles": [
@@ -57405,6 +58921,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:marialy-rivas",
+    "name": "Marialy Rivas",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:mariam-abou-ouf",
     "name": "Mariam Abou Ouf",
     "roles": [
@@ -57517,6 +59042,15 @@
     "name": "Marianne Sägebrecht",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mariano-cohn",
+    "name": "Mariano Cohn",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -57661,6 +59195,15 @@
     "name": "Marie-José Nat",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:marie-karkashadze",
+    "name": "Marie Karkashadze",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -58324,15 +59867,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:mark-gustafson",
-    "name": "Mark Gustafson",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:mark-herman",
     "name": "Mark Herman",
     "roles": [
@@ -58686,6 +60220,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:mart-n-rejtman",
+    "name": "Martín Rejtman",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:marta-bergman",
     "name": "Marta Bergman",
     "roles": [
@@ -59023,6 +60566,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:martin-smith",
+    "name": "Martin Smith",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:martin-strange-hansen",
     "name": "Martin Strange-Hansen",
     "roles": [
@@ -59050,6 +60602,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:martina-parenti",
+    "name": "Martina Parenti",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:martina-scrinzi",
     "name": "Martina Scrinzi",
     "roles": [
@@ -59070,6 +60631,15 @@
   {
     "id": "person:martine-froissard",
     "name": "Martine Froissard",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:martine-frossard",
+    "name": "Martine Frossard",
     "roles": [
       "director"
     ],
@@ -59410,6 +60980,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:massimo-d-anolfi",
+    "name": "Massimo D'Anolfi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:massimo-dallamano",
     "name": "Massimo Dallamano",
     "roles": [
@@ -59502,6 +61081,15 @@
   {
     "id": "person:matan-yair",
     "name": "Matan Yair",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:matev-luzar",
+    "name": "Matevž Luzar",
     "roles": [
       "director"
     ],
@@ -59880,6 +61468,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:matthew-saville",
+    "name": "Matthew Saville",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:matthew-vaughn",
     "name": "Matthew Vaughn",
     "roles": [
@@ -60061,6 +61658,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:maurice-phillips",
+    "name": "Maurice Phillips",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:maurice-pialat",
     "name": "Maurice Pialat",
     "roles": [
@@ -60169,6 +61775,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:max-neufeld",
+    "name": "Max Neufeld",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:max-nosseck",
     "name": "Max Nosseck",
     "roles": [
@@ -60244,6 +61859,15 @@
   {
     "id": "person:maxence-voiseux",
     "name": "Maxence Voiseux",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:maxim-pozdorovkin",
+    "name": "Maxim Pozdorovkin",
     "roles": [
       "director"
     ],
@@ -60663,6 +62287,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:menghui-huang",
+    "name": "Menghui Huang",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:meni-yaesh",
     "name": "Meni Yaesh",
     "roles": [
@@ -60900,6 +62533,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:micha-englert",
+    "name": "Michał Englert",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:micha-l-dacheux",
     "name": "Michaël Dacheux",
     "roles": [
@@ -61101,6 +62743,15 @@
   {
     "id": "person:michael-caton-jones",
     "name": "Michael Caton-Jones",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:michael-chapman",
+    "name": "Michael Chapman",
     "roles": [
       "director"
     ],
@@ -61336,6 +62987,15 @@
   {
     "id": "person:michael-gwisdek",
     "name": "Michael Gwisdek",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:michael-hadjimischev",
+    "name": "Michael Hadjimischev",
     "roles": [
       "director"
     ],
@@ -61698,15 +63358,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:michael-sarne",
-    "name": "Michael Sarne",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:michael-sarrazin",
     "name": "Michael Sarrazin",
     "roles": [
@@ -61791,6 +63442,15 @@
   {
     "id": "person:michael-sporn",
     "name": "Michael Sporn",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:michael-stainer-hutchins",
+    "name": "Michael Stainer-Hutchins",
     "roles": [
       "director"
     ],
@@ -62052,6 +63712,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:michel-debats",
+    "name": "Michel Debats",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:michel-denisot",
     "name": "Michel Denisot",
     "roles": [
@@ -62130,6 +63799,15 @@
     "roles": [
       "director",
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:michel-houellebecq",
+    "name": "Michel Houellebecq",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -62469,8 +64147,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:miguel-ngel-moulet",
-    "name": "Miguel Ángel Moulet",
+    "id": "person:miguel-ngel-olivares",
+    "name": "Miguel Ángel Olivares",
     "roles": [
       "director"
     ],
@@ -62607,15 +64285,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:mike-johnson",
-    "name": "Mike Johnson",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:mike-kaplan",
     "name": "Mike Kaplan",
     "roles": [
@@ -62630,6 +64299,15 @@
     "roles": [
       "director",
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mike-majoros",
+    "name": "Mike Majoros",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -62718,6 +64396,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:mikey-please",
+    "name": "Mikey Please",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:mikha-l-hers",
     "name": "Mikhaël Hers",
     "roles": [
@@ -62784,6 +64471,15 @@
   {
     "id": "person:mikhail-ulyanov",
     "name": "Mikhail Ulyanov",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mikheil-kalatozishvili",
+    "name": "Mikheil Kalatozishvili",
     "roles": [
       "director"
     ],
@@ -63163,6 +64859,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:minoru-kawasaki",
+    "name": "Minoru Kawasaki",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:minoru-shibuya",
     "name": "Minoru Shibuya",
     "roles": [
@@ -63298,6 +65003,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:miroslav-cik-n",
+    "name": "Miroslav Cikán",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:miroslav-joki",
     "name": "Miroslav Jokić",
     "roles": [
@@ -63408,6 +65122,15 @@
   {
     "id": "person:miwa-nishikawa",
     "name": "Miwa Nishikawa",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:miyoji-ieki",
+    "name": "Miyoji Ieki",
     "roles": [
       "director"
     ],
@@ -63723,6 +65446,15 @@
   {
     "id": "person:mona-convert",
     "name": "Mona Convert",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mona-fastvold",
+    "name": "Mona Fastvold",
     "roles": [
       "director"
     ],
@@ -64257,6 +65989,15 @@
     "name": "Mychael Danna",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:mykola-ovcharov",
+    "name": "Mykola Ovcharov",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -64876,6 +66617,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:natalia-smirnoff",
+    "name": "Natalia Smirnoff",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:natalie-portman",
     "name": "Natalie Portman",
     "roles": [
@@ -65077,6 +66827,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:neil-boyle",
+    "name": "Neil Boyle",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:neil-burger",
     "name": "Neil Burger",
     "roles": [
@@ -65090,6 +66849,15 @@
     "name": "Neil Diamond",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:neil-hunter",
+    "name": "Neil Hunter",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -65181,6 +66949,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:nelofer-pazira",
+    "name": "Nelofer Pazira",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:nelson-carlo-de-los-santos-arias",
     "name": "Nelson Carlo De Los Santos Arias",
     "roles": [
@@ -65201,6 +66978,15 @@
   {
     "id": "person:nelson-yu-lik-wai",
     "name": "Nelson Yu Lik-wai",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:nemanja-budisavljevi",
+    "name": "Nemanja Budisavljević",
     "roles": [
       "director"
     ],
@@ -65326,6 +67112,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:nicholas-jarecki",
+    "name": "Nicholas Jarecki",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:nicholas-jasenovec",
     "name": "Nicholas Jasenovec",
     "roles": [
@@ -65420,6 +67215,15 @@
   {
     "id": "person:nick-grinde",
     "name": "Nick Grinde",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:nick-helm",
+    "name": "Nick Helm",
     "roles": [
       "director"
     ],
@@ -65672,6 +67476,15 @@
   {
     "id": "person:nicolas-roeg",
     "name": "Nicolas Roeg",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:nicolas-roy",
+    "name": "Nicolas Roy",
     "roles": [
       "director"
     ],
@@ -65942,6 +67755,15 @@
   {
     "id": "person:nikola-ljuca",
     "name": "Nikola Ljuca",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:nikola-majdak",
+    "name": "Nikola Majdak",
     "roles": [
       "director"
     ],
@@ -66347,6 +68169,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:noella-smith",
+    "name": "Noella Smith",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:noomi-rapace",
     "name": "Noomi Rapace",
     "roles": [
@@ -66442,15 +68273,6 @@
     "name": "Norman Corwin",
     "roles": [
       "writer"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:norman-ferguson",
-    "name": "Norman Ferguson",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -66591,15 +68413,6 @@
     "name": "Norman Wexler",
     "roles": [
       "writer"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:norman-wright",
-    "name": "Norman Wright",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -66761,6 +68574,15 @@
   {
     "id": "person:ola-simonsson",
     "name": "Ola Simonsson",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:olaf-kraemer",
+    "name": "Olaf Kraemer",
     "roles": [
       "director"
     ],
@@ -67096,8 +68918,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:olle-nordemar",
-    "name": "Olle Nordemar",
+    "id": "person:olney-s-o-paulo",
+    "name": "Olney São Paulo",
     "roles": [
       "director"
     ],
@@ -67105,8 +68927,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:olney-s-o-paulo",
-    "name": "Olney São Paulo",
+    "id": "person:olubunmi-ogunsola",
+    "name": "Olubunmi Ogunsola",
     "roles": [
       "director"
     ],
@@ -67224,15 +69046,6 @@
   {
     "id": "person:oren-jacoby",
     "name": "Oren Jacoby",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:oren-moverman",
-    "name": "Oren Moverman",
     "roles": [
       "director"
     ],
@@ -67396,6 +69209,15 @@
   {
     "id": "person:oscar-ruiz-navia",
     "name": "Oscar Ruiz Navia",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:oscar-sharp",
+    "name": "Oscar Sharp",
     "roles": [
       "director"
     ],
@@ -67674,6 +69496,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:p-l-schiffer",
+    "name": "Pál Schiffer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:p-l-sletaune",
     "name": "Pål Sletaune",
     "roles": [
@@ -67836,6 +69667,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:paco-plaza",
+    "name": "Paco Plaza",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:paddy-chayefsky",
     "name": "Paddy Chayefsky",
     "roles": [
@@ -67900,8 +69740,26 @@
     "tmdbId": null
   },
   {
+    "id": "person:palle-kj-rulff-schmidt",
+    "name": "Palle Kjærulff-Schmidt",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:paloma-rocha",
     "name": "Paloma Rocha",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:paloma-schachmann",
+    "name": "Paloma Schachmann",
     "roles": [
       "director"
     ],
@@ -67956,6 +69814,15 @@
   {
     "id": "person:pamela-harris",
     "name": "Pamela Harris",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:pamela-robertson-pearce",
+    "name": "Pamela Robertson-Pearce",
     "roles": [
       "director"
     ],
@@ -68199,6 +70066,15 @@
   {
     "id": "person:pascale-bailly",
     "name": "Pascale Bailly",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:pascale-egli",
+    "name": "Pascale Egli",
     "roles": [
       "director"
     ],
@@ -68496,6 +70372,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:patrick-chen",
+    "name": "Patrick Chen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:patrick-conrad",
     "name": "Patrick Conrad",
     "roles": [
@@ -68681,6 +70566,15 @@
     "name": "Patty McCormack",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:paul-almond",
+    "name": "Paul Almond",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -69019,6 +70913,15 @@
     "name": "Paul Jarrico",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:paul-jay",
+    "name": "Paul Jay",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -69569,6 +71472,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:paulo-sacramento",
+    "name": "Paulo Sacramento",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:paulus-manker",
     "name": "Paulus Manker",
     "roles": [
@@ -69580,6 +71492,15 @@
   {
     "id": "person:pavel-chukhray",
     "name": "Pavel Chukhray",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:pavel-frolov",
+    "name": "Pavel Frolov",
     "roles": [
       "director"
     ],
@@ -69634,6 +71555,15 @@
   {
     "id": "person:pawe-pawlikowski",
     "name": "Paweł Pawlikowski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:pawo-choyning-dorji",
+    "name": "Pawo Choyning Dorji",
     "roles": [
       "director"
     ],
@@ -70029,15 +71959,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:pernille-fischer-christensen",
-    "name": "Pernille Fischer Christensen",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:perry-ferguson",
     "name": "Perry Ferguson",
     "roles": [
@@ -70058,6 +71979,15 @@
   {
     "id": "person:pes",
     "name": "PES",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:petar-valchanov",
+    "name": "Petar Valchanov",
     "roles": [
       "director"
     ],
@@ -70283,8 +72213,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:peter-faiman",
-    "name": "Peter Faiman",
+    "id": "person:peter-entell",
+    "name": "Peter Entell",
     "roles": [
       "director"
     ],
@@ -70659,24 +72589,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:peter-r-hunt",
-    "name": "Peter R. Hunt",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:peter-ramsey",
-    "name": "Peter Ramsey",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:peter-riegert",
     "name": "Peter Riegert",
     "roles": [
@@ -70825,6 +72737,15 @@
   {
     "id": "person:peter-watkins",
     "name": "Peter Watkins",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:peter-webb",
+    "name": "Peter Webb",
     "roles": [
       "director"
     ],
@@ -71164,6 +73085,15 @@
   {
     "id": "person:philippe-arthuys",
     "name": "Philippe Arthuys",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:philippe-barassat",
+    "name": "Philippe Barassat",
     "roles": [
       "director"
     ],
@@ -71594,15 +73524,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:pierre-coffin",
-    "name": "Pierre Coffin",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:pierre-collings",
     "name": "Pierre Collings",
     "roles": [
@@ -71696,15 +73617,6 @@
   {
     "id": "person:pierre-henri-gibert",
     "name": "Pierre-Henri Gibert",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:pierre-henri-salfati",
-    "name": "Pierre-Henri Salfati",
     "roles": [
       "director"
     ],
@@ -72255,8 +74167,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q123179396",
-    "name": "Q123179396",
+    "id": "person:q138508968",
+    "name": "Q138508968",
     "roles": [
       "director"
     ],
@@ -72264,8 +74176,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q1254876",
-    "name": "Q1254876",
+    "id": "person:q138508971",
+    "name": "Q138508971",
     "roles": [
       "director"
     ],
@@ -72273,107 +74185,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q131909925",
-    "name": "Q131909925",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q131910188",
-    "name": "Q131910188",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q131925324",
-    "name": "Q131925324",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q13909",
-    "name": "Q13909",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q15821783",
-    "name": "Q15821783",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q15850989",
-    "name": "Q15850989",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q1702808",
-    "name": "Q1702808",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q17149414",
-    "name": "Q17149414",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q18920395",
-    "name": "Q18920395",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q2033737",
-    "name": "Q2033737",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q22105253",
-    "name": "Q22105253",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q22107595",
-    "name": "Q22107595",
+    "id": "person:q25100",
+    "name": "Q25100",
     "roles": [
       "director"
     ],
@@ -72390,8 +74203,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q27042397",
-    "name": "Q27042397",
+    "id": "person:q270097",
+    "name": "Q270097",
     "roles": [
       "director"
     ],
@@ -72399,17 +74212,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q295207",
-    "name": "Q295207",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q3428436",
-    "name": "Q3428436",
+    "id": "person:q318149",
+    "name": "Q318149",
     "roles": [
       "director"
     ],
@@ -72426,8 +74230,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q42574",
-    "name": "Q42574",
+    "id": "person:q483118",
+    "name": "Q483118",
     "roles": [
       "director"
     ],
@@ -72435,98 +74239,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:q487094",
-    "name": "Q487094",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q505780",
-    "name": "Q505780",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q506352",
-    "name": "Q506352",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q611429",
-    "name": "Q611429",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q6409804",
-    "name": "Q6409804",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q6565236",
-    "name": "Q6565236",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q658661",
-    "name": "Q658661",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q725006",
-    "name": "Q725006",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q742622",
-    "name": "Q742622",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q952621",
-    "name": "Q952621",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:q9545711",
-    "name": "Q9545711",
+    "id": "person:q6014455",
+    "name": "Q6014455",
     "roles": [
       "director"
     ],
@@ -72536,6 +74250,15 @@
   {
     "id": "person:qiu-yang",
     "name": "Qiu Yang",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:qu-jingkai",
+    "name": "Qu Jingkai",
     "roles": [
       "director"
     ],
@@ -72617,6 +74340,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:r-g-springsteen",
+    "name": "R.G. Springsteen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:r-gis-wargnier",
     "name": "Régis Wargnier",
     "roles": [
@@ -72637,6 +74369,15 @@
   {
     "id": "person:r-j-cutler",
     "name": "R.J. Cutler",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:r-ka-alm-si",
+    "name": "Réka Almási",
     "roles": [
       "director"
     ],
@@ -73306,8 +75047,35 @@
     "tmdbId": null
   },
   {
+    "id": "person:ramin-niami",
+    "name": "Ramin Niami",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ran-huang",
     "name": "Ran Huang",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ran-tal",
+    "name": "Ran Tal",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ran-tian",
+    "name": "Ran Tian",
     "roles": [
       "director"
     ],
@@ -73320,6 +75088,15 @@
     "roles": [
       "director",
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:randa-chahal-sabbag",
+    "name": "Randa Chahal Sabbag",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -73409,6 +75186,15 @@
   {
     "id": "person:rangel-vulchanov",
     "name": "Rangel Vulchanov",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:rankin",
+    "name": "Rankin",
     "roles": [
       "director"
     ],
@@ -73535,15 +75321,6 @@
   {
     "id": "person:ratchapoom-boonbunchachoke",
     "name": "Ratchapoom Boonbunchachoke",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:rattana-pestonji",
-    "name": "Rattana Pestonji",
     "roles": [
       "director"
     ],
@@ -74022,6 +75799,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:reginald-mills",
+    "name": "Reginald Mills",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:reginald-rose",
     "name": "Reginald Rose",
     "roles": [
@@ -74484,6 +76270,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ric-hurtado",
+    "name": "Éric Hurtado",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ric-rochant",
     "name": "Éric Rochant",
     "roles": [
@@ -74532,6 +76327,15 @@
   {
     "id": "person:ricardo-alves-j-nior",
     "name": "Ricardo Alves Júnior",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ricardo-becher",
+    "name": "Ricardo Becher",
     "roles": [
       "director"
     ],
@@ -74746,6 +76550,15 @@
     "name": "Richard Connell",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:richard-corso",
+    "name": "Richard Corso",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -75070,6 +76883,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:richard-leacock",
+    "name": "Richard Leacock",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:richard-lester",
     "name": "Richard Lester",
     "roles": [
@@ -75269,6 +77091,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:richard-schmiechen",
+    "name": "Richard Schmiechen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:richard-schweizer",
     "name": "Richard Schweizer",
     "roles": [
@@ -75289,6 +77120,15 @@
   {
     "id": "person:richard-starzak",
     "name": "Richard Starzak",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:richard-statile",
+    "name": "Richard Statile",
     "roles": [
       "director"
     ],
@@ -75402,6 +77242,15 @@
     "roles": [
       "director",
       "producer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ricky-ko",
+    "name": "Ricky Ko",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -75643,15 +77492,6 @@
   {
     "id": "person:rob-gnant",
     "name": "Rob Gnant",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:rob-letterman",
-    "name": "Rob Letterman",
     "roles": [
       "director"
     ],
@@ -75924,6 +77764,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:robert-butler",
+    "name": "Robert Butler",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:robert-c-jones",
     "name": "Robert C. Jones",
     "roles": [
@@ -76127,6 +77976,7 @@
     "id": "person:robert-flaherty",
     "name": "Robert Flaherty",
     "roles": [
+      "director",
       "writer"
     ],
     "imdbId": null,
@@ -76378,6 +78228,15 @@
   {
     "id": "person:robert-m-n-goz",
     "name": "Robert Ménégoz",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:robert-m-nard",
+    "name": "Robert Ménard",
     "roles": [
       "director"
     ],
@@ -77161,15 +79020,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:rodney-rothman",
-    "name": "Rodney Rothman",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:rodolphe-marconi",
     "name": "Rodolphe Marconi",
     "roles": [
@@ -77440,6 +79290,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:roger-spottiswoode",
+    "name": "Roger Spottiswoode",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:roger-vadim",
     "name": "Roger Vadim",
     "roles": [
@@ -77683,6 +79542,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:roman-hodel",
+    "name": "Roman Hodel",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:roman-kroitor",
     "name": "Roman Kroitor",
     "roles": [
@@ -77738,6 +79606,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:romuald-karmakar",
+    "name": "Romuald Karmakar",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ron-clements",
     "name": "Ron Clements",
     "roles": [
@@ -77769,6 +79646,15 @@
     "name": "Ron Howard",
     "roles": [
       "cast",
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ron-lagomarsino",
+    "name": "Ron Lagomarsino",
+    "roles": [
       "director"
     ],
     "imdbId": null,
@@ -77922,15 +79808,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:ronnie-del-carmen",
-    "name": "Ronnie del Carmen",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:rooney-mara",
     "name": "Rooney Mara",
     "roles": [
@@ -78004,6 +79881,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:rose-bond",
+    "name": "Rose Bond",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:rose-byrne",
     "name": "Rose Byrne",
     "roles": [
@@ -78026,6 +79912,15 @@
     "name": "Rosemary Leach",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:roser-aguilar",
+    "name": "Roser Aguilar",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -78257,6 +80152,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ruben-levi-sznajderman",
+    "name": "Ruben Levi Sznajderman",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ruben-stlund",
     "name": "Ruben Östlund",
     "roles": [
@@ -78350,6 +80254,15 @@
   {
     "id": "person:rudolph-caringi",
     "name": "Rudolph Caringi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:rudolph-cartier",
+    "name": "Rudolph Cartier",
     "roles": [
       "director"
     ],
@@ -78592,6 +80505,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ruthie-shatz",
+    "name": "Ruthie Shatz",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ruxandra-medrea",
     "name": "Ruxandra Medrea",
     "roles": [
@@ -78713,6 +80635,15 @@
   {
     "id": "person:ryszard-bugajski",
     "name": "Ryszard Bugajski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:ryuichi-hiroki",
+    "name": "Ryuichi Hiroki",
     "roles": [
       "director"
     ],
@@ -78865,6 +80796,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:s-ren-pilmark",
+    "name": "Søren Pilmark",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:s-rgio-machado",
     "name": "Sérgio Machado",
     "roles": [
@@ -78951,15 +80891,6 @@
     "roles": [
       "cast",
       "writer"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:sacha-gervasi",
-    "name": "Sacha Gervasi",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -79273,6 +81204,15 @@
   {
     "id": "person:sam-cullman",
     "name": "Sam Cullman",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:sam-cutler-kreutz",
+    "name": "Sam Cutler-Kreutz",
     "roles": [
       "director"
     ],
@@ -79824,6 +81764,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:sandra-ensby",
+    "name": "Sandra Ensby",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:sandra-goldbacher",
     "name": "Sandra Goldbacher",
     "roles": [
@@ -79853,6 +81802,15 @@
   {
     "id": "person:sandra-kogut",
     "name": "Sandra Kogut",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:sandra-virginia-bereza",
+    "name": "Sandra Virginia Bereza",
     "roles": [
       "director"
     ],
@@ -79941,15 +81899,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:sang-il-lee",
-    "name": "Sang-il Lee",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:sanjay-leela-bhansali",
     "name": "Sanjay Leela Bhansali",
     "roles": [
@@ -79970,6 +81919,15 @@
   {
     "id": "person:santiago-barzi",
     "name": "Santiago Barzi",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:santiago-giralt",
+    "name": "Santiago Giralt",
     "roles": [
       "director"
     ],
@@ -80268,6 +82226,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:sasha-das",
+    "name": "Sasha Das",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:sasha-wolf",
     "name": "Sasha Wolf",
     "roles": [
@@ -80451,15 +82418,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:scott-derrickson",
-    "name": "Scott Derrickson",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:scott-frank",
     "name": "Scott Frank",
     "roles": [
@@ -80628,6 +82586,15 @@
   {
     "id": "person:sean-fine",
     "name": "Sean Fine",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:sean-garrity",
+    "name": "Sean Garrity",
     "roles": [
       "director"
     ],
@@ -80943,8 +82910,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:serge-hanin",
-    "name": "Serge Hanin",
+    "id": "person:serge-georgeon",
+    "name": "Serge Georgeon",
     "roles": [
       "director"
     ],
@@ -81188,6 +83155,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:sergio-morkin",
+    "name": "Sergio Morkin",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:sergio-nasca",
     "name": "Sergio Nasca",
     "roles": [
@@ -81226,6 +83202,15 @@
   {
     "id": "person:sergiu-nicolaescu",
     "name": "Sergiu Nicolaescu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:serik-aprimov",
+    "name": "Serik Aprimov",
     "roles": [
       "director"
     ],
@@ -81585,15 +83570,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:shawn-levy",
-    "name": "Shawn Levy",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:shawn-slovo",
     "name": "Shawn Slovo",
     "roles": [
@@ -81938,15 +83914,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:shu-qi",
-    "name": "Shu Qi",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:shuhan-liao",
     "name": "Shuhan Liao",
     "roles": [
@@ -82003,15 +83970,6 @@
   {
     "id": "person:shyam-benegal",
     "name": "Shyam Benegal",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:si-n-h-der",
-    "name": "Siân Héder",
     "roles": [
       "director"
     ],
@@ -82247,6 +84205,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:silas-pierce",
+    "name": "Silas Pierce",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:silk-stockings",
     "name": "Silk Stockings",
     "roles": [
@@ -82368,6 +84335,15 @@
   {
     "id": "person:simon-cahn",
     "name": "Simon Cahn",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:simon-callow",
+    "name": "Simon Callow",
     "roles": [
       "director"
     ],
@@ -82575,6 +84551,15 @@
   {
     "id": "person:skip-battaglia",
     "name": "Skip Battaglia",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:sky-hopinka",
+    "name": "Sky Hopinka",
     "roles": [
       "director"
     ],
@@ -83370,6 +85355,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:stanley-forman",
+    "name": "Stanley Forman",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:stanley-hawes",
     "name": "Stanley Hawes",
     "roles": [
@@ -83489,6 +85483,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:stef-desmyter",
+    "name": "Stef Desmyter",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:stefan-arsenijevi",
     "name": "Stefan Arsenijević",
     "roles": [
@@ -83536,6 +85539,15 @@
   {
     "id": "person:stefan-ivanci",
     "name": "Stefan Ivancić",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:stefan-j-ger",
+    "name": "Stefan Jäger",
     "roles": [
       "director"
     ],
@@ -83697,15 +85709,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:stephanie-black",
-    "name": "Stephanie Black",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:stephanie-gorin",
     "name": "Stephanie Gorin",
     "roles": [
@@ -83766,15 +85769,6 @@
     "name": "Stephen Boyd",
     "roles": [
       "cast"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:stephen-chbosky",
-    "name": "Stephen Chbosky",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -83935,15 +85929,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:stephen-sommers",
-    "name": "Stephen Sommers",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:stephen-verona",
     "name": "Stephen Verona",
     "roles": [
@@ -83991,15 +85976,6 @@
   {
     "id": "person:steve-binder",
     "name": "Steve Binder",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:steve-box",
-    "name": "Steve Box",
     "roles": [
       "director"
     ],
@@ -84057,15 +86033,6 @@
   {
     "id": "person:steve-gordon",
     "name": "Steve Gordon",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:steve-hickner",
-    "name": "Steve Hickner",
     "roles": [
       "director"
     ],
@@ -84151,15 +86118,6 @@
     "name": "Steve Pink",
     "roles": [
       "writer"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:steve-purcell",
-    "name": "Steve Purcell",
-    "roles": [
-      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -84267,15 +86225,6 @@
   {
     "id": "person:steven-lippman",
     "name": "Steven Lippman",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:steven-lisberger",
-    "name": "Steven Lisberger",
     "roles": [
       "director"
     ],
@@ -84612,6 +86561,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:sumito-sakakibara",
+    "name": "Sumito Sakakibara",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:sumitra-peries",
     "name": "Sumitra Peries",
     "roles": [
@@ -84928,6 +86886,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:sven-gr-nlykke",
+    "name": "Sven Grønlykke",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:sven-nykvist",
     "name": "Sven Nykvist",
     "roles": [
@@ -85173,6 +87140,24 @@
     "tmdbId": null
   },
   {
+    "id": "person:tage-danielsson",
+    "name": "Tage Danielsson",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:taha-khan",
+    "name": "Taha Khan",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tahani-rached",
     "name": "Tahani Rached",
     "roles": [
@@ -85309,6 +87294,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:takis-vougiouklakis",
+    "name": "Takis Vougiouklakis",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:talal-derki",
     "name": "Talal Derki",
     "roles": [
@@ -85356,6 +87350,15 @@
   {
     "id": "person:tam-s-fej-r",
     "name": "Tamás Fejér",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tamae-garateguy",
+    "name": "Tamae Garateguy",
     "roles": [
       "director"
     ],
@@ -85429,6 +87432,15 @@
   {
     "id": "person:tambi-larsen",
     "name": "Tambi Larsen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tan-chui-mui",
+    "name": "Tan Chui Mui",
     "roles": [
       "director"
     ],
@@ -85557,7 +87569,6 @@
     "id": "person:tate-taylor",
     "name": "Tate Taylor",
     "roles": [
-      "director",
       "writer"
     ],
     "imdbId": null,
@@ -85863,6 +87874,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:temur-babluani",
+    "name": "Temur Babluani",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tengiz-abuladze",
     "name": "Tengiz Abuladze",
     "roles": [
@@ -85983,6 +88003,15 @@
   {
     "id": "person:terence-young",
     "name": "Terence Young",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:teresa-de-pelegr",
+    "name": "Teresa De Pelegrí",
     "roles": [
       "director"
     ],
@@ -86202,6 +88231,15 @@
   {
     "id": "person:tet-vasconcellos",
     "name": "Teté Vasconcellos",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tetsuhiko-tsuchiya",
+    "name": "Tetsuhiko Tsuchiya",
     "roles": [
       "director"
     ],
@@ -86551,6 +88589,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:theo-rhys",
+    "name": "Theo Rhys",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:theodore-bikel",
     "name": "Theodore Bikel",
     "roles": [
@@ -86751,6 +88798,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:thomas-balm-s",
+    "name": "Thomas Balmès",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:thomas-bangalter",
     "name": "Thomas Bangalter",
     "roles": [
@@ -86760,8 +88816,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:thomas-bardinet",
-    "name": "Thomas Bardinet",
+    "id": "person:thomas-bezucha",
+    "name": "Thomas Bezucha",
     "roles": [
       "director"
     ],
@@ -86987,6 +89043,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:thomas-percy-kim",
+    "name": "Thomas Percy Kim",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:thomas-rickman",
     "name": "Thomas Rickman",
     "roles": [
@@ -87131,6 +89196,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tienne-p-rier",
+    "name": "Étienne Périer",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tiernan-macbride",
     "name": "Tiernan Macbride",
     "roles": [
@@ -87177,6 +89251,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tim-huntley",
+    "name": "Tim Huntley",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tim-johnson",
     "name": "Tim Johnson",
     "roles": [
@@ -87197,6 +89280,15 @@
   {
     "id": "person:tim-macmillan",
     "name": "Tim Macmillan",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tim-mccarthy",
+    "name": "Tim McCarthy",
     "roles": [
       "director"
     ],
@@ -87244,15 +89336,6 @@
   {
     "id": "person:tim-thaddeus-cahill",
     "name": "Tim Thaddeus Cahill",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:tim-watts",
-    "name": "Tim Watts",
     "roles": [
       "director"
     ],
@@ -87318,6 +89401,15 @@
     "name": "Timothy Harris",
     "roles": [
       "writer"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:timothy-hittle",
+    "name": "Timothy Hittle",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -87522,6 +89614,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tod-lending",
+    "name": "Tod Lending",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:todd-field",
     "name": "Todd Field",
     "roles": [
@@ -87590,6 +89691,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tolomush-okeev",
+    "name": "Tolomush Okeev",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tom-abrams",
     "name": "Tom Abrams",
     "roles": [
@@ -87635,6 +89745,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tom-chetwode-barton",
+    "name": "Tom Chetwode-Barton",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tom-conti",
     "name": "Tom Conti",
     "roles": [
@@ -87662,8 +89781,8 @@
     "tmdbId": null
   },
   {
-    "id": "person:tom-dicillo",
-    "name": "Tom DiCillo",
+    "id": "person:tom-desimone",
+    "name": "Tom DeSimone",
     "roles": [
       "director"
     ],
@@ -87730,6 +89849,15 @@
     "name": "Tom Hulce",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tom-hunsinger",
+    "name": "Tom Hunsinger",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -87881,15 +90009,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:tom-shadyac",
-    "name": "Tom Shadyac",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:tom-stoppard",
     "name": "Tom Stoppard",
     "roles": [
@@ -87948,6 +90067,15 @@
   {
     "id": "person:tomas-alfredson",
     "name": "Tomas Alfredson",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tomas-villum-jensen",
+    "name": "Tomas Villum Jensen",
     "roles": [
       "director"
     ],
@@ -88150,6 +90278,15 @@
     "name": "Tony Curtis",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tony-gangitano",
+    "name": "Tony Gangitano",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -88634,6 +90771,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:tudor-m-r-scu",
+    "name": "Tudor Mărăscu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:tuesday-weld",
     "name": "Tuesday Weld",
     "roles": [
@@ -88645,6 +90791,15 @@
   {
     "id": "person:tulio-demicheli",
     "name": "Tulio Demicheli",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:turner-ross",
+    "name": "Turner Ross",
     "roles": [
       "director"
     ],
@@ -88665,6 +90820,24 @@
     "name": "Twiggy",
     "roles": [
       "cast"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:twisted121",
+    "name": "Twisted121",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:tyler-orton",
+    "name": "Tyler Orton",
+    "roles": [
+      "director"
     ],
     "imdbId": null,
     "tmdbId": null
@@ -88967,6 +91140,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:ursula-ferrara",
+    "name": "Ursula Ferrara",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:ursula-meier",
     "name": "Ursula Meier",
     "roles": [
@@ -89003,15 +91185,6 @@
     "tmdbId": null
   },
   {
-    "id": "person:uwe-brandner",
-    "name": "Uwe Brandner",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
     "id": "person:v-clav-bed-ich",
     "name": "Václav Bedřich",
     "roles": [
@@ -89032,6 +91205,15 @@
   {
     "id": "person:v-clav-marhoul",
     "name": "Václav Marhoul",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:v-clav-t-borsk",
+    "name": "Václav Táborský",
     "roles": [
       "director"
     ],
@@ -89095,6 +91277,15 @@
   {
     "id": "person:v-shantaram",
     "name": "V. Shantaram",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:v-t-klus-k",
+    "name": "Vít Klusák",
     "roles": [
       "director"
     ],
@@ -89219,6 +91410,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:valentin-potier",
+    "name": "Valentin Potier",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:valentin-yezhov",
     "name": "Valentin Yezhov",
     "roles": [
@@ -89322,15 +91522,6 @@
   {
     "id": "person:valerie-curtin",
     "name": "Valerie Curtin",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:valerie-faris",
-    "name": "Valerie Faris",
     "roles": [
       "director"
     ],
@@ -90361,6 +92552,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:virginia-eleuteri-serpieri",
+    "name": "Virginia Eleuteri Serpieri",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:virginia-kellogg",
     "name": "Virginia Kellogg",
     "roles": [
@@ -90740,6 +92940,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:volker-schlecht",
+    "name": "Volker Schlecht",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:vyacheslav-krishtofovich",
     "name": "Vyacheslav Krishtofovich",
     "roles": [
@@ -90831,7 +93040,7 @@
   },
   {
     "id": "person:waad-al-kateab",
-    "name": "Waad al-Kateab",
+    "name": "Waad Al-Kateab",
     "roles": [
       "director"
     ],
@@ -91057,7 +93266,7 @@
   },
   {
     "id": "person:walter-lima-jr",
-    "name": "Walter Lima Jr.",
+    "name": "Walter Lima Jr",
     "roles": [
       "director"
     ],
@@ -91540,6 +93749,15 @@
   {
     "id": "person:wiard-ihnen",
     "name": "Wiard Ihnen",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:wilbert-rideau",
+    "name": "Wilbert Rideau",
     "roles": [
       "director"
     ],
@@ -92127,6 +94345,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:william-mcgregor",
+    "name": "William McGregor",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:william-monahan",
     "name": "William Monahan",
     "roles": [
@@ -92156,6 +94383,15 @@
   {
     "id": "person:william-novik",
     "name": "William Novik",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:william-perlberg",
+    "name": "William Perlberg",
     "roles": [
       "director"
     ],
@@ -92436,6 +94672,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:wojciech-smarzowski",
+    "name": "Wojciech Smarzowski",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:wojciech-solarz",
     "name": "Wojciech Solarz",
     "roles": [
@@ -92691,6 +94936,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:xavier-tera",
+    "name": "Xavier Tera",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:xiao-yen-wang",
     "name": "Xiao-Yen Wang",
     "roles": [
@@ -92907,6 +95161,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:yan-jun",
+    "name": "Yan Jun",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:yana-ugrekhelidze",
     "name": "Yana Ugrekhelidze",
     "roles": [
@@ -93098,6 +95361,15 @@
   {
     "id": "person:yasujir-ozu",
     "name": "Yasujirō Ozu",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:yasuz-masumura",
+    "name": "Yasuzō Masumura",
     "roles": [
       "director"
     ],
@@ -93791,6 +96063,15 @@
     "tmdbId": null
   },
   {
+    "id": "person:yves-montmayeur",
+    "name": "Yves Montmayeur",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
     "id": "person:yves-piat",
     "name": "Yves Piat",
     "roles": [
@@ -93856,6 +96137,15 @@
   {
     "id": "person:z-lf-livaneli",
     "name": "Zülfü Livaneli",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:z-z-gamboa",
+    "name": "Zézé Gamboa",
     "roles": [
       "director"
     ],
@@ -94099,15 +96389,6 @@
   {
     "id": "person:zdravko-velimirovi",
     "name": "Zdravko Velimirović",
-    "roles": [
-      "director"
-    ],
-    "imdbId": null,
-    "tmdbId": null
-  },
-  {
-    "id": "person:zeka-laplaine",
-    "name": "Zeka Laplaine",
     "roles": [
       "director"
     ],
@@ -94459,6 +96740,15 @@
   {
     "id": "person:zu-feng",
     "name": "Zu Feng",
+    "roles": [
+      "director"
+    ],
+    "imdbId": null,
+    "tmdbId": null
+  },
+  {
+    "id": "person:zuza-banasinska",
+    "name": "Zuza Banasinska",
     "roles": [
       "director"
     ],
