@@ -36,6 +36,24 @@
     "isHonoraryAward": false
   },
   {
+    "id": "bafta:bafta-award-for-best-casting",
+    "festivalId": "bafta",
+    "name": "BAFTA Award for Best Casting",
+    "normalizedName": "bafta-award-for-best-casting",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "bafta:bafta-award-for-best-children-s-family-film",
+    "festivalId": "bafta",
+    "name": "BAFTA Award for Best Children's & Family Film",
+    "normalizedName": "bafta-award-for-best-children-s-family-film",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "bafta:bafta-award-for-best-direction",
     "festivalId": "bafta",
     "name": "BAFTA Award for Best Direction",
@@ -58,15 +76,6 @@
     "festivalId": "bafta",
     "name": "BAFTA Award for Best Film",
     "normalizedName": "bafta-award-for-best-film",
-    "scope": "film",
-    "isAward": true,
-    "isHonoraryAward": false
-  },
-  {
-    "id": "bafta:bafta-award-for-best-foreign-actor",
-    "festivalId": "bafta",
-    "name": "BAFTA Award for Best Foreign Actor",
-    "normalizedName": "bafta-award-for-best-foreign-actor",
     "scope": "film",
     "isAward": true,
     "isHonoraryAward": false
@@ -3519,15 +3528,6 @@
     "isHonoraryAward": false
   },
   {
-    "id": "cannes:best-screenplay-award",
-    "festivalId": "cannes",
-    "name": "Best Screenplay Award",
-    "normalizedName": "best-screenplay-award",
-    "scope": "film",
-    "isAward": true,
-    "isHonoraryAward": false
-  },
-  {
     "id": "cannes:best-short-documentary",
     "festivalId": "cannes",
     "name": "Best Short Documentary",
@@ -6147,12 +6147,39 @@
     "isHonoraryAward": false
   },
   {
+    "id": "golden-globes:golden-globe-award-for-best-actress-in-a-motion-picture-musical-",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Actress in a Motion Picture – Musical or Comedy",
+    "normalizedName": "golden-globe-award-for-best-actress-in-a-motion-picture-musical-",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "golden-globes:golden-globe-award-for-best-actress-miniseries-or-television-fil",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Actress – Miniseries or Television Film",
+    "normalizedName": "golden-globe-award-for-best-actress-miniseries-or-television-fil",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "golden-globes:golden-globe-award-for-best-actress-motion-picture-drama",
     "festivalId": "golden-globes",
     "name": "Golden Globe Award for Best Actress – Motion Picture Drama",
     "normalizedName": "golden-globe-award-for-best-actress-motion-picture-drama",
     "scope": "film",
     "isAward": true,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "golden-globes:golden-globe-award-for-best-actress-television-series-musical-or",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Actress – Television Series Musical or Comedy",
+    "normalizedName": "golden-globe-award-for-best-actress-television-series-musical-or",
+    "scope": "film",
+    "isAward": false,
     "isHonoraryAward": false
   },
   {
@@ -6183,10 +6210,28 @@
     "isHonoraryAward": false
   },
   {
+    "id": "golden-globes:golden-globe-award-for-best-film-promoting-international-underst",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Film Promoting International Understanding",
+    "normalizedName": "golden-globe-award-for-best-film-promoting-international-underst",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "golden-globes:golden-globe-award-for-best-limited-or-anthology-series-or-telev",
     "festivalId": "golden-globes",
     "name": "Golden Globe Award for Best Limited or Anthology Series or Television Film",
     "normalizedName": "golden-globe-award-for-best-limited-or-anthology-series-or-telev",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "golden-globes:golden-globe-award-for-best-motion-picture",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Motion Picture",
+    "normalizedName": "golden-globe-award-for-best-motion-picture",
     "scope": "film",
     "isAward": false,
     "isHonoraryAward": false
@@ -6228,6 +6273,15 @@
     "isHonoraryAward": false
   },
   {
+    "id": "golden-globes:golden-globe-award-for-best-original-song",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for Best Original Song",
+    "normalizedName": "golden-globe-award-for-best-original-song",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "golden-globes:golden-globe-award-for-best-screenplay",
     "festivalId": "golden-globes",
     "name": "Golden Globe Award for Best Screenplay",
@@ -6252,6 +6306,24 @@
     "normalizedName": "golden-globe-award-for-best-supporting-actress-motion-picture",
     "scope": "film",
     "isAward": true,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "golden-globes:golden-globe-award-for-new-star-of-the-year-actor",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for New Star of the Year – Actor",
+    "normalizedName": "golden-globe-award-for-new-star-of-the-year-actor",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "golden-globes:golden-globe-award-for-new-star-of-the-year-actress",
+    "festivalId": "golden-globes",
+    "name": "Golden Globe Award for New Star of the Year – Actress",
+    "normalizedName": "golden-globe-award-for-new-star-of-the-year-actress",
+    "scope": "film",
+    "isAward": false,
     "isHonoraryAward": false
   },
   {
@@ -13095,6 +13167,15 @@
     "isHonoraryAward": false
   },
   {
+    "id": "oscars:academy-award-for-best-unique-and-artistic-picture",
+    "festivalId": "oscars",
+    "name": "Academy Award for Best Unique and Artistic Picture",
+    "normalizedName": "academy-award-for-best-unique-and-artistic-picture",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "oscars:academy-award-for-best-visual-effects",
     "festivalId": "oscars",
     "name": "Academy Award for Best Visual Effects",
@@ -13131,12 +13212,30 @@
     "isHonoraryAward": false
   },
   {
+    "id": "oscars:academy-award-for-unique-and-artistic-production",
+    "festivalId": "oscars",
+    "name": "Academy Award for Unique and Artistic Production",
+    "normalizedName": "academy-award-for-unique-and-artistic-production",
+    "scope": "film",
+    "isAward": false,
+    "isHonoraryAward": false
+  },
+  {
     "id": "oscars:academy-honorary-award",
     "festivalId": "oscars",
     "name": "Academy Honorary Award",
     "normalizedName": "academy-honorary-award",
     "scope": "film",
     "isAward": true,
+    "isHonoraryAward": false
+  },
+  {
+    "id": "oscars:africa-movie-academy-award-for-best-short-film",
+    "festivalId": "oscars",
+    "name": "Africa Movie Academy Award for Best Short Film",
+    "normalizedName": "africa-movie-academy-award-for-best-short-film",
+    "scope": "film",
+    "isAward": false,
     "isHonoraryAward": false
   },
   {
@@ -14073,15 +14172,6 @@
     "normalizedName": "best-writing-title-writing",
     "scope": "film",
     "isAward": false,
-    "isHonoraryAward": false
-  },
-  {
-    "id": "oscars:c-sar-award-for-best-foreign-film",
-    "festivalId": "oscars",
-    "name": "César Award for Best Foreign Film",
-    "normalizedName": "c-sar-award-for-best-foreign-film",
-    "scope": "film",
-    "isAward": true,
     "isHonoraryAward": false
   },
   {
@@ -15871,15 +15961,6 @@
     "festivalId": "sundance",
     "name": "Sundance World Cinema Dramatic Special Jury Award for Ensemble Acting",
     "normalizedName": "sundance-world-cinema-dramatic-special-jury-award-for-ensemble-a",
-    "scope": "film",
-    "isAward": true,
-    "isHonoraryAward": false
-  },
-  {
-    "id": "sundance:the-waldo-salt-screenwriting-award",
-    "festivalId": "sundance",
-    "name": "The Waldo Salt Screenwriting Award",
-    "normalizedName": "the-waldo-salt-screenwriting-award",
     "scope": "film",
     "isAward": true,
     "isHonoraryAward": false

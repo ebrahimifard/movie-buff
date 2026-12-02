@@ -4984,6 +4984,14 @@
     "endDate": null
   },
   {
+    "id": "bafta-1948",
+    "festivalId": "bafta",
+    "year": 1948,
+    "edition": null,
+    "startDate": null,
+    "endDate": null
+  },
+  {
     "id": "golden-globes-1948",
     "festivalId": "golden-globes",
     "year": 1948,
@@ -5331,6 +5339,14 @@
     "id": "oscars-1928",
     "festivalId": "oscars",
     "year": 1928,
+    "edition": null,
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "id": "oscars-1927",
+    "festivalId": "oscars",
+    "year": 1927,
     "edition": null,
     "startDate": null,
     "endDate": null
